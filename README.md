@@ -9,7 +9,6 @@ amplification happen. Ported and redesigned from a cudaq notebook to run on any 
 |------|-----|-------------|
 | `Grover_Lab_Student.ipynb` | Participants | 6 fill-in-the-blank exercises (`### TODO`) |
 | `Grover_Lab_Solution.ipynb` | TA | Same notebook with every blank filled + verified |
-| `TA_GUIDE.md` | TA | Minute-by-minute plan, answers, pitfalls, FAQ |
 
 ## Quickstart
 ```bash
